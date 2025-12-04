@@ -1,0 +1,5 @@
+{
+  "name": "WebInsight AI",
+  "description": "A comprehensive website analysis tool powered by Gemini. Get detailed insights, competitor comparisons, and actionable UI/UX recommendations for any URL.",
+  "requestFramePermissions": []
+}
